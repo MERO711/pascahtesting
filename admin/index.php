@@ -26,7 +26,6 @@ requireAdminPage();
       <p class="eyebrow">CONTENT ADMINISTRATION</p>
       <h1>Archive dashboard</h1>
       <p>Create, update, and remove artifact and cultural value records, upload 3D models, and add interactive model hotspots. Changes appear in the matching province archive and its viewer page.</p>
-      <p class="storage-notice"><strong>Shared storage:</strong> edits are saved by the PHP server and appear in other browsers using this same server. For mobile testing, connect your phone to the same Wi-Fi and open the site using this computer’s local network address.</p>
     </section>
     <div class="feedback-row">
       <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
